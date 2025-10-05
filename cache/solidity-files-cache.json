@@ -1,0 +1,77 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Support\\source\\repos\\blockchain-seaas-smart-contract\\contracts\\RecordStore.sol": {
+      "lastModificationDate": 1756933128893,
+      "contentHash": "7584a9e1668964cce0aaa2e7a54cc2e9",
+      "sourceName": "contracts/RecordStore.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "RecordStore"
+      ]
+    },
+    "C:\\Users\\Support\\source\\repos\\blockchain-seaas-smart-contract\\contracts\\SensorStore.sol": {
+      "lastModificationDate": 1757027990018,
+      "contentHash": "e8a5d0d45a9390832f6a7511f318560c",
+      "sourceName": "contracts/SensorStore.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "SensorStore"
+      ]
+    }
+  }
+}
